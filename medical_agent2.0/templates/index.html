@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MediAssist — Medical AI Agent</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Syne:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="sidebar">
+
+    <div class="user-profile">
+    <div class="avatar">👤</div>
+    <div>
+        <h4 id="userName">User</h4>
+        <p id="userEmail">user@gmail.com</p>
+    </div>
+</div>
+
+        <div class="sidebar-header">
+            <h2 class="logo">🩺 MediAssist</h2>
+</div>
+
+
+    <button class="new-chat-btn">
+        + New Chat
+    </button>
+
+    <input
+    type="text"
+    placeholder="Search chats..."
+    class="search-bar"/>
+
+<div class="nav-menu">
+
+    <button class="nav-item">
+        🏠 Home
+    </button>
+
+    <button class="nav-item">
+        💬 Chats
+    </button>
+
+    <button class="nav-item">
+        📋 Reports
+    </button>
+
+    <button class="nav-item">
+        ❤️ Health Tracker
+    </button>
+
+    <button class="nav-item">
+        ⚙️ Settings
+    </button>
+
+</div>
+
+<div class="history">
+    <h3>History</h3>
+    <div id="history-item"></div>
+</div>
+
+<div id="chatHistory">
+</div>
+</div>
+</div>
+
+
+<div class="main-content">
+
+    <div class="disclaimer">
+        ⚠️ For informational purposes only. Always consult a qualified doctor for medical advice.
+    </div>
+
+    <div id="messages">
+
+        <div class="hero">
+            <div class="ai-icon">🩺</div>
+            <h1>MediAssist AI</h1>
+            <p>Your intelligent healthcare companion</p>
+
+            <div class="chat-area"></div>
+        </div>
+
+        <div class="quick-actions">
+            <div class="card">🩺 Check Symptoms</div>
+            <div class="card">💊 Medicine Info</div>
+            <div class="card">📋 Health Report</div>
+        </div>
+
+        <div id="msgList"></div>
+
+    </div>
+
+    <div class="input-area">
+        <div class="input-wrap">
+
+            <textarea
+                id="msgInput"
+                placeholder="Describe your symptoms or ask a medical question..."
+            ></textarea>
+
+            <button class="send-btn" id="sendBtn">
+                ➤
+            </button>
+
+        </div>
+
+        <p class="hint">
+            Press Enter to send • Shift+Enter for new line
+        </p>
+    </div>
+
+</div>
+
+<script src="../static/script.js"></script>
+</body>
+</html>
